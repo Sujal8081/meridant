@@ -1,0 +1,200 @@
+{
+ "stats": [
+  {
+   "n": "500+",
+   "label": "Candidates guided"
+  },
+  {
+   "n": "12",
+   "label": "US states reached"
+  },
+  {
+   "n": "98%",
+   "label": "Client satisfaction"
+  },
+  {
+   "n": "3.2×",
+   "label": "Average lead growth"
+  }
+ ],
+ "aboutStats": [
+  {
+   "n": "500+",
+   "label": "Candidates guided"
+  },
+  {
+   "n": "120+",
+   "label": "Brands supported"
+  },
+  {
+   "n": "12",
+   "label": "US states reached"
+  },
+  {
+   "n": "24h",
+   "label": "Quote turnaround"
+  }
+ ],
+ "cases": [
+  {
+   "cat": "Careers",
+   "client": "Tech professional placed in the USA",
+   "title": "From 0 interviews to 4 offers in 8 weeks",
+   "desc": "Resume, LinkedIn and a US-focused job search plan.",
+   "n1": "4",
+   "l1": "offers",
+   "n2": "8",
+   "l2": "weeks"
+  },
+  {
+   "cat": "Marketing",
+   "client": "D2C brand SEO and content",
+   "title": "+184% organic traffic in 6 months",
+   "desc": "Technical SEO fixes and a content plan that compounds.",
+   "n1": "+184%",
+   "l1": "traffic",
+   "n2": "6",
+   "l2": "months"
+  },
+  {
+   "cat": "Marketing",
+   "client": "B2B SaaS paid ads",
+   "title": "3.2× more qualified leads",
+   "desc": "Google and Meta campaigns rebuilt around buyer intent.",
+   "n1": "3.2×",
+   "l1": "leads",
+   "n2": "-31%",
+   "l2": "cost per lead"
+  },
+  {
+   "cat": "Branding",
+   "client": "Fintech startup identity",
+   "title": "A brand investors remembered",
+   "desc": "New logo, guidelines and a launch-ready pitch look.",
+   "n1": "1",
+   "l1": "brand system",
+   "n2": "3",
+   "l2": "weeks"
+  },
+  {
+   "cat": "Web",
+   "client": "Consulting firm website",
+   "title": "Bounce rate down 42%",
+   "desc": "A fast, clear website with a booking flow that converts.",
+   "n1": "-42%",
+   "l1": "bounce rate",
+   "n2": "2×",
+   "l2": "enquiries"
+  },
+  {
+   "cat": "Careers",
+   "client": "Finance analyst relocation plan",
+   "title": "Interview-ready in 5 weeks",
+   "desc": "Targeted outreach and mock interviews for US roles.",
+   "n1": "9",
+   "l1": "interviews",
+   "n2": "5",
+   "l2": "weeks"
+  }
+ ],
+ "posts": [
+  {
+   "cat": "Careers",
+   "read": "6 min read",
+   "title": "How to tailor your resume for US recruiters",
+   "url": "/contact"
+  },
+  {
+   "cat": "Careers",
+   "read": "5 min read",
+   "title": "The LinkedIn checklist that gets recruiter messages",
+   "url": "/contact"
+  },
+  {
+   "cat": "Marketing",
+   "read": "7 min read",
+   "title": "SEO basics for small businesses",
+   "url": "/contact"
+  },
+  {
+   "cat": "Marketing",
+   "read": "8 min read",
+   "title": "Paid ads or SEO: where should your first budget go?",
+   "url": "/contact"
+  },
+  {
+   "cat": "Careers",
+   "read": "6 min read",
+   "title": "Interview answers made simple with the STAR method",
+   "url": "/contact"
+  },
+  {
+   "cat": "Branding",
+   "read": "4 min read",
+   "title": "Brand trust: what visitors notice in five seconds",
+   "url": "/contact"
+  }
+ ],
+ "tests": [
+  {
+   "q": "They made the whole US job search feel clear and doable.",
+   "name": "Client name",
+   "role": "Software Engineer"
+  },
+  {
+   "q": "Our traffic and leads grew faster than we expected.",
+   "name": "Client name",
+   "role": "Founder, D2C brand"
+  },
+  {
+   "q": "Professional, fast and always transparent.",
+   "name": "Client name",
+   "role": "Head of Growth"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who is Meridant for?",
+   "a": "Professionals who want to work in the USA, and businesses that want to grow through marketing."
+  },
+  {
+   "q": "How does the career service work?",
+   "a": "We start with a free call, build a plan, then work with you weekly on your resume, outreach and interviews."
+  },
+  {
+   "q": "What marketing services do you offer?",
+   "a": "SEO and content, social and paid ads, branding and web design, and email."
+  },
+  {
+   "q": "How long does it take to get started?",
+   "a": "You get a clear plan and quote within 24 hours of our first call."
+  },
+  {
+   "q": "Do you guarantee a job or sales?",
+   "a": "No one honestly can. We guarantee clear work, transparent pricing and regular reporting."
+  }
+ ],
+ "team": [
+  {
+   "name": "Founder Name",
+   "role": "Founder and CEO"
+  },
+  {
+   "name": "Team Member",
+   "role": "Head of Careers"
+  },
+  {
+   "name": "Team Member",
+   "role": "Head of Marketing"
+  },
+  {
+   "name": "Team Member",
+   "role": "Design Lead"
+  }
+ ],
+ "contact": {
+  "email": "hello@meridant.in",
+  "site": "meridant.in",
+  "location": "Serving clients across the USA"
+ }
+}
