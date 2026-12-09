@@ -1,0 +1,15 @@
+# Meridant
+
+> Meridant is a careers and marketing partner. It helps professionals reach jobs in the USA (resume and LinkedIn, job search strategy, interview coaching, offer support) and helps businesses get found, trusted and chosen online (SEO, social and paid ads, branding, web design, email).
+
+## Pages
+- [Meridant](https://meridant.vercel.app): Meridant helps professionals land jobs in the USA and helps businesses get found, trusted and chosen online with SEO, ads and branding.
+- [Services](https://meridant.vercel.app/services): Career placement for professionals and marketing for businesses: resume and LinkedIn help, interview coaching, SEO, paid ads and web design.
+- [Case Studies](https://meridant.vercel.app/case-studies): See real results from Meridant: job offers for US-bound professionals, higher organic traffic, more qualified leads and stronger brands.
+- [Blog](https://meridant.vercel.app/blog): Practical guides on getting hired in the USA and growing your business online, from resumes and LinkedIn to SEO and paid ads.
+- [About Meridant](https://meridant.vercel.app/about): Meridant is a careers and marketing partner helping professionals reach US jobs and businesses grow with honest, measurable results.
+- [Contact Meridant](https://meridant.vercel.app/contact): Tell Meridant your career or marketing goal. Book a free call or send a message and get a clear plan and quote within 24 hours.
+
+## Contact
+- Email: hello@meridant.in
+- Serving clients across the USA
