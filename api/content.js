@@ -4,7 +4,7 @@ const gh=()=>({u:`https://api.github.com/repos/${process.env.GITHUB_REPO}/conten
 const valid=d=>{
   if(!d||typeof d!=='object')return false;
   const ks=Object.keys(KEYS);if(Object.keys(d).length!==ks.length)return false;
-  const s=v=>typeof v==='string'&&v.length<5000;
+  const s=v=>typeof v==='string'&&v.length<60000;
   for(const k of ks){
     if(KEYS[k]){if(!Array.isArray(d[k])||d[k].length>100)return false;for(const it of d[k])if(!it||typeof it!=='object'||!Object.values(it).every(s))return false}
     else if(!d[k]||!Object.values(d[k]).every(s))return false;
