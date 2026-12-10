@@ -222,7 +222,7 @@
    "role": "Co-Founder & CHO",
    "linkedin": "https://www.linkedin.com/in/ajay-mungapatil-2a690734b/",
    "img": "/uploads/1796904167126-ajay-pro-photo.jpg",
-   "shape": "",
+   "shape": "circle",
    "focus": "center"
   },
   {
@@ -230,7 +230,7 @@
    "role": "Founder & CEO",
    "linkedin": "https://www.linkedin.com/in/sujal-mehta-86426121b/",
    "img": "/uploads/1796904271998-whatsapp-image-2026-08-26-at-17-23-39.jpg",
-   "shape": "",
+   "shape": "short",
    "focus": ""
   },
   {
@@ -238,7 +238,7 @@
    "role": "Co-Founder & Head of Marketing",
    "linkedin": "https://www.linkedin.com/in/vansh-metkar/",
    "img": "/uploads/1796904226800-vansh-pro-photo.jpg",
-   "shape": "",
+   "shape": "landscape",
    "focus": "center"
   }
  ],
