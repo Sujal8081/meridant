@@ -44,7 +44,8 @@
    "n1": "4",
    "l1": "offers",
    "n2": "8",
-   "l2": "weeks"
+   "l2": "weeks",
+   "img": ""
   },
   {
    "cat": "Marketing",
@@ -54,7 +55,8 @@
    "n1": "+184%",
    "l1": "traffic",
    "n2": "6",
-   "l2": "months"
+   "l2": "months",
+   "img": ""
   },
   {
    "cat": "Marketing",
@@ -64,7 +66,8 @@
    "n1": "3.2×",
    "l1": "leads",
    "n2": "-31%",
-   "l2": "cost per lead"
+   "l2": "cost per lead",
+   "img": ""
   },
   {
    "cat": "Branding",
@@ -74,7 +77,8 @@
    "n1": "1",
    "l1": "brand system",
    "n2": "3",
-   "l2": "weeks"
+   "l2": "weeks",
+   "img": ""
   },
   {
    "cat": "Web",
@@ -84,7 +88,8 @@
    "n1": "-42%",
    "l1": "bounce rate",
    "n2": "2×",
-   "l2": "enquiries"
+   "l2": "enquiries",
+   "img": ""
   },
   {
    "cat": "Careers",
@@ -94,7 +99,8 @@
    "n1": "9",
    "l1": "interviews",
    "n2": "5",
-   "l2": "weeks"
+   "l2": "weeks",
+   "img": ""
   }
  ],
  "posts": [
@@ -102,37 +108,49 @@
    "cat": "Careers",
    "read": "6 min read",
    "title": "How to tailor your resume for US recruiters",
-   "url": "/contact"
+   "slug": "",
+   "img": "",
+   "body": ""
   },
   {
    "cat": "Careers",
    "read": "5 min read",
    "title": "The LinkedIn checklist that gets recruiter messages",
-   "url": "/contact"
+   "slug": "",
+   "img": "",
+   "body": ""
   },
   {
    "cat": "Marketing",
    "read": "7 min read",
    "title": "SEO basics for small businesses",
-   "url": "/contact"
+   "slug": "",
+   "img": "",
+   "body": ""
   },
   {
    "cat": "Marketing",
    "read": "8 min read",
    "title": "Paid ads or SEO: where should your first budget go?",
-   "url": "/contact"
+   "slug": "",
+   "img": "",
+   "body": ""
   },
   {
    "cat": "Careers",
    "read": "6 min read",
    "title": "Interview answers made simple with the STAR method",
-   "url": "/contact"
+   "slug": "",
+   "img": "",
+   "body": ""
   },
   {
    "cat": "Branding",
    "read": "4 min read",
    "title": "Brand trust: what visitors notice in five seconds",
-   "url": "/contact"
+   "slug": "",
+   "img": "",
+   "body": ""
   }
  ],
  "tests": [
@@ -177,15 +195,21 @@
  "team": [
   {
    "name": "Ajay Mungapatil",
-   "role": "Co-Founder & CHO"
+   "role": "Co-Founder & CHO",
+   "linkedin": "https://www.linkedin.com/in/ajay-mungapatil-2a690734b/",
+   "img": "/uploads/1796903402539-ajay-pro-photo.jpg"
   },
   {
    "name": "Sujal Mehta",
-   "role": "Founder & CEO"
+   "role": "Founder & CEO",
+   "linkedin": "https://www.linkedin.com/in/sujal-mehta-86426121b/",
+   "img": ""
   },
   {
    "name": "Vansh Metkar",
-   "role": "Co-Founder & Head of Marketing"
+   "role": "Co-Founder & Head of Marketing",
+   "linkedin": "",
+   "img": "/uploads/1796903421518-vansh-pro-photo.jpg"
   }
  ],
  "contact": {
