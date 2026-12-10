@@ -45,7 +45,9 @@
    "l1": "offers",
    "n2": "8",
    "l2": "weeks",
-   "img": ""
+   "img": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Marketing",
@@ -56,7 +58,9 @@
    "l1": "traffic",
    "n2": "6",
    "l2": "months",
-   "img": ""
+   "img": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Marketing",
@@ -67,7 +71,9 @@
    "l1": "leads",
    "n2": "-31%",
    "l2": "cost per lead",
-   "img": ""
+   "img": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Branding",
@@ -78,7 +84,9 @@
    "l1": "brand system",
    "n2": "3",
    "l2": "weeks",
-   "img": ""
+   "img": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Web",
@@ -89,7 +97,9 @@
    "l1": "bounce rate",
    "n2": "2×",
    "l2": "enquiries",
-   "img": ""
+   "img": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Careers",
@@ -100,7 +110,9 @@
    "l1": "interviews",
    "n2": "5",
    "l2": "weeks",
-   "img": ""
+   "img": "",
+   "shape": "",
+   "focus": ""
   }
  ],
  "posts": [
@@ -110,7 +122,9 @@
    "title": "How to tailor your resume for US recruiters",
    "slug": "",
    "img": "",
-   "body": ""
+   "body": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Careers",
@@ -118,7 +132,9 @@
    "title": "The LinkedIn checklist that gets recruiter messages",
    "slug": "",
    "img": "",
-   "body": ""
+   "body": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Marketing",
@@ -126,7 +142,9 @@
    "title": "SEO basics for small businesses",
    "slug": "",
    "img": "",
-   "body": ""
+   "body": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Marketing",
@@ -134,7 +152,9 @@
    "title": "Paid ads or SEO: where should your first budget go?",
    "slug": "",
    "img": "",
-   "body": ""
+   "body": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Careers",
@@ -142,7 +162,9 @@
    "title": "Interview answers made simple with the STAR method",
    "slug": "",
    "img": "",
-   "body": ""
+   "body": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "cat": "Branding",
@@ -150,7 +172,9 @@
    "title": "Brand trust: what visitors notice in five seconds",
    "slug": "",
    "img": "",
-   "body": ""
+   "body": "",
+   "shape": "",
+   "focus": ""
   }
  ],
  "tests": [
@@ -197,19 +221,25 @@
    "name": "Ajay Mungapatil",
    "role": "Co-Founder & CHO",
    "linkedin": "https://www.linkedin.com/in/ajay-mungapatil-2a690734b/",
-   "img": ""
+   "img": "/uploads/1796904167126-ajay-pro-photo.jpg",
+   "shape": "",
+   "focus": "top"
   },
   {
    "name": "Sujal Mehta",
    "role": "Founder & CEO",
    "linkedin": "https://www.linkedin.com/in/sujal-mehta-86426121b/",
-   "img": ""
+   "img": "",
+   "shape": "",
+   "focus": ""
   },
   {
    "name": "Vansh Metkar",
    "role": "Co-Founder & Head of Marketing",
    "linkedin": "https://www.linkedin.com/in/vansh-metkar/",
-   "img": ""
+   "img": "",
+   "shape": "",
+   "focus": ""
   }
  ],
  "contact": {
