@@ -176,20 +176,16 @@
  ],
  "team": [
   {
-   "name": "Founder Name",
-   "role": "Founder and CEO"
+   "name": "Ajay Mungapatil",
+   "role": "Co-Founder & CHO"
   },
   {
-   "name": "Team Member",
-   "role": "Head of Careers"
+   "name": "Sujal Mehta",
+   "role": "Founder & CEO"
   },
   {
-   "name": "Team Member",
-   "role": "Head of Marketing"
-  },
-  {
-   "name": "Team Member",
-   "role": "Design Lead"
+   "name": "Vansh Metkar",
+   "role": "Co-Founder & Head of Marketing"
   }
  ],
  "contact": {
