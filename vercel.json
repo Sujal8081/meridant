@@ -1,1 +1,1 @@
-{"cleanUrls":true,"rewrites":[{"source":"/admin","destination":"/api/admin"}]}
+{"cleanUrls":true,"rewrites":[{"source":"/admin","destination":"/api/admin"},{"source":"/blog/:slug","destination":"/post.html"}]}
