@@ -45,3 +45,4 @@ footer{background:var(--navy);color:#b9c6ee;padding:64px 0 32px;font-size:14px}f
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
 .art{max-width:760px}.art p{font-size:18px;margin:0 0 20px;color:#2a3558}.art h2{font-size:30px;margin:36px 0 12px}.narrow{max-width:800px}
 .card a.in{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--blue)}.card a.in:hover{text-decoration:underline}
+.img.tm{background:linear-gradient(135deg,var(--blue),var(--sky))}
