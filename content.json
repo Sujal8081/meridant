@@ -124,7 +124,9 @@
    "img": "",
    "body": "",
    "shape": "",
-   "focus": ""
+   "focus": "",
+   "date": "",
+   "excerpt": ""
   },
   {
    "cat": "Careers",
@@ -134,7 +136,9 @@
    "img": "",
    "body": "",
    "shape": "",
-   "focus": ""
+   "focus": "",
+   "date": "",
+   "excerpt": ""
   },
   {
    "cat": "Marketing",
@@ -144,7 +148,9 @@
    "img": "",
    "body": "",
    "shape": "",
-   "focus": ""
+   "focus": "",
+   "date": "",
+   "excerpt": ""
   },
   {
    "cat": "Marketing",
@@ -154,7 +160,9 @@
    "img": "",
    "body": "",
    "shape": "",
-   "focus": ""
+   "focus": "",
+   "date": "",
+   "excerpt": ""
   },
   {
    "cat": "Careers",
@@ -164,7 +172,9 @@
    "img": "",
    "body": "",
    "shape": "",
-   "focus": ""
+   "focus": "",
+   "date": "",
+   "excerpt": ""
   },
   {
    "cat": "Branding",
@@ -174,7 +184,9 @@
    "img": "",
    "body": "",
    "shape": "",
-   "focus": ""
+   "focus": "",
+   "date": "",
+   "excerpt": ""
   }
  ],
  "tests": [
@@ -245,6 +257,7 @@
  "contact": {
   "email": "hello@meridant.in",
   "site": "meridant.in",
-  "location": "Serving clients across the USA"
+  "location": "Serving clients across the USA",
+  "phone": ""
  }
 }
