@@ -9,7 +9,7 @@ const R={stats:s=>`<div><b data-n="${s.n}">${s.n}</b>${s.label}</div>`,tests:t=>
 $('[data-r]').forEach(e=>{const k=e.dataset.r;e.innerHTML=D[k].map(R[k=='aboutStats'?'stats':k]).join('')});$('[data-k]').forEach(e=>e.textContent=D.contact[e.dataset.k]);
 const cc=x=>`<a class="card rv" href="/contact" data-c="${x[0]}"><div class="img"${im(x[5],x[6],x[7])}></div><span class="chip">${x[0]}</span><small>${x[1]}</small><h3 style="margin-top:10px">${x[2]}</h3><p>${x[3]}</p><div class="mini"><div><b data-n="${x[4][0]}">${x[4][0]}</b>${x[4][1]}</div><div><b>${x[4][2]}</b>${x[4][3]}</div></div></a>`;
 const bc=x=>`<a class="card rv" href="${x[3]}" data-c="${x[0]}"><div class="img"${im(x[4],x[5],x[6])}></div><span class="chip">${x[0]}</span><small>${x[1]}</small><h3 style="margin-top:10px">${x[2]}</h3></a>`;
-$('#cases').forEach(e=>e.innerHTML=C.slice(0,+e.dataset.n||6).map(cc).join(''));
+$('#cases').forEach(e=>e.innerHTML=C.slice(0,+e.dataset.max||6).map(cc).join(''));
 $('#posts').forEach(e=>e.innerHTML=B.map(bc).join(''));
 $('.chips button').forEach(b=>b.onclick=()=>{$('.chips button').forEach(x=>x.classList.toggle('on',x==b));$('[data-c]').forEach(c=>c.style.display=b.dataset.f=='All'||c.dataset.c==b.dataset.f?'':'none')});
 const ph=(D.contact.phone||'').trim(),dg=ph.replace(/\D/g,'');
